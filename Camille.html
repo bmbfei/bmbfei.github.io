@@ -4,12 +4,31 @@
     <meta charset="UTF-8">
     <title>Title</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body{
+            font-family: 'Roboto Condensed', sans-serif;
+        }
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url("images/2.jpg");
+            background-size: cover;
+            background-attachment: fixed;
+            filter: blur(10px);
+            z-index: -1;
+        }
+    </style>
 </head>
 <body>
 <header>
     <h1>Here is Camille's zone </h1>
     <nav>
-        <a href="home.html">Home</a> | <a href="characters.html">Characters</a>
+        <a href="home.html">Home |</a><a href="characters.html"> Characters</a>
     </nav>
 </header>
 
@@ -31,7 +50,7 @@
         </iframe>
     </section>
 </main>
-<audio src="audio/music.mp3" autoplay></audio>
+<audio src="audio/music.mp3" autoplay controls loop></audio>
 <footer>
     <p>&copy; 2026 Personal Website. All rights reserved.</p>
 </footer>
