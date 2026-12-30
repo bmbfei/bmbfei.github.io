@@ -1,6 +1,9 @@
 body {
     background-color: #C1B2A3;
-    font-family: Arial, sans-serif;
+    font-family: 'Roboto Condensed', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
 }
 
 audio {
@@ -40,7 +43,6 @@ th, td {
     background-color: #f0f8ff;
 }
 
-/* Style for form elements */
 form {
     margin: 20px auto;
     padding: 20px;
@@ -50,25 +52,6 @@ form {
     box-sizing: border-box;
 }
 
-input[type="text"],
-input[type="email"],
-input[type="password"],
-select {
-    padding: 8px;
-    margin: 5px 0 10px 0;
-    border: 1px solid #999;
-    width: 100%;
-    box-sizing: border-box;
-}
-/* Text styling for body and general text */
-body {
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 16px;
-    line-height: 1.6;
-    color: #333;
-}
-
-/* Headings */
 h1 {
     text-shadow: 2px 2px 10px black;
     font-size: 5em;
@@ -94,7 +77,7 @@ h3 {
     font-weight: bold;
 }
 
-/* Paragraphs and links */
+
 p {
     text-shadow: 2px 2px 10px white;
     font-size: 2em;
@@ -114,7 +97,7 @@ a:hover {
     text-decoration: underline;
 }
 
-/* Table text */
+
 th {
     background-color: #d32f2f;
     color: white;
@@ -126,7 +109,7 @@ td {
     color: #444;
 }
 
-/* Form labels and input text */
+
 label {
     font-weight: bold;
     color: #d32f2f;
@@ -146,7 +129,8 @@ select {
     width: 100%;
     box-sizing: border-box;
 }
-/* Change how navigation links are displayed */
+
+
 nav a {
     display: inline-block;
     margin-right: 10px;
@@ -154,16 +138,17 @@ nav a {
     color: #004080;
 }
 
-/* Hide an element but keep space */
+
 .hide-with-visibility {
     visibility: hidden;
 }
 
-/* Hide an element completely */
+
 .hide-with-display {
     display: none;
 }
-/* Relative positioning */
+
+
 .relative-box {
     WIDTH: 90%;
     position: relative;
@@ -174,18 +159,8 @@ nav a {
     border: 4px solid #E3BD8D;
 }
 
-/* Absolute positioning */
-.absolute-box {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    width: 200px;
-    background-color: #ffe0e0;
-    padding: 10px;
-    border: 1px solid red;
-}
 
-/* Fixed positioning for navigation */
+
 .fixed-nav {
     position: fixed;
     top: 0;
@@ -197,14 +172,8 @@ nav a {
     padding: 10px 0;
     z-index: 1000;
 }
-/* Float image to the left */
-.float-left {
-    float: left;
-    margin: 10px;
-    width: 150px;
-    height: auto;
-}
-/* Basic transform on hover */
+
+
 .transform-hover {
     transition: transform 0.3s ease;
 }
@@ -213,7 +182,7 @@ nav a {
     transform: scale(1.05) translateY(-5px);
 }
 
-/* Rotate image on hover */
+
 .rotate-image {
     transition: transform 0.4s ease;
 }
@@ -221,7 +190,8 @@ nav a {
 .rotate-image:hover {
     transform: rotate(10deg);
 }
-/* Smooth color transition for buttons */
+
+
 button {
     background-color: #CDD1D3;
     border: solid #8ABCD1;
@@ -235,17 +205,19 @@ button:hover {
     background-color: #0056b3;
     transform: scale(1.05);
 }
-/* Keyframes for fade-in animation */
+
+
 @keyframes fadeIn {
     from { opacity: 0; }
     to { opacity: 1; }
 }
 
-/* Apply animation to element */
+
 .fade-in {
     animation: fadeIn 2s ease-in-out;
 }
-/* Card with hover effect */
+
+
 .card {
     width: 250px;
     padding: 15px;
